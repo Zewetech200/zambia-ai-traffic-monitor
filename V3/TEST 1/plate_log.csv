@@ -1,0 +1,3 @@
+frame,track_id,class,plate,plate_conf,speed_kmh,speed_mph,status,zone,screenshot
+105,36,car,CLSA,0.04,27.2,16.9,NORMAL,Urban / Built-up Area (50 km/h),plates/36_CLSA_f105.jpg
+120,25,car,32SX,0.05,12.5,7.8,NORMAL,Urban / Built-up Area (50 km/h),plates/25_32SX_f120.jpg

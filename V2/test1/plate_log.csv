@@ -1,0 +1,3 @@
+frame,track_id,class,plate,plate_conf,speed_kmh,speed_mph,status,screenshot
+105,36,car,CLSA,0.04,37.1,23.1,MOVING,plates/track36_CLSA_f105.jpg
+120,25,car,32SX,0.05,9.4,5.8,MOVING,plates/track25_32SX_f120.jpg

@@ -1,0 +1,2 @@
+frame,track_id,class,plate,plate_conf,speed_kmh,speed_mph,status,zone,screenshot
+405,63,car,765Y,0.43,1.4,0.9,PARKED,Roundabout (30 km/h),plates/63_765Y_f405.jpg

@@ -1,0 +1,2 @@
+frame,track_id,class,plate,plate_conf,speed_kmh,speed_mph,status,screenshot
+405,63,car,765Y,0.43,2.8,1.7,MOVING,plates/track63_765Y_f405.jpg

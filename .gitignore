@@ -1,0 +1,2 @@
+# Ignore large video outputs (exceeding GitHub's 100 MB limit)
+*.mp4
